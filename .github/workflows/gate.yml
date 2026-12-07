@@ -52,7 +52,4 @@ jobs:
           terraform show -json tf.plan > plan.json
 
       - name: OPA gate (conftest)
-        uses: instrumenta/conftest-action@master
-        with:
-          files: stages/${{ matrix.stage }}/plan.json
-          policy: policy
+        run: docker run --rm -v "${{ github.workspace }}:/project" -w /project openpolicyagent/conftest:latest test -p policy stages/${{ matrix.stage }}/plan.json
