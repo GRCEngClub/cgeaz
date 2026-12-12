@@ -24,7 +24,7 @@ for each is in [ARCHITECTURE.md](ARCHITECTURE.md); accepted gaps are in
 
 | Component | What it does | CSF 2.0 |
 |---|---|---|
-| Read-first Defender plan activation (`StorageAccounts`, `KeyVaults`) | Reads every plan's current tier, then enables only the baseline plans that are missing; plans already at Standard are adopted, not recreated | DE.CM, ID.RA |
+| Read-first Defender plan activation (`KeyVaults`) | Reads every plan's current tier, then enables only the baseline plans that are missing; plans already at Standard are adopted, not recreated. **(fork)** `StorageAccounts` removed for cost and set back to Free; accepted as RA-004 | DE.CM, ID.RA |
 | NIST CSF 2.0 regulatory standard (subscription assignment) | Defender assesses resources against the framework continuously; these assessments are what the collector captures | ID.RA, GV.OV |
 
 ## Stage 03 — Evidence Store

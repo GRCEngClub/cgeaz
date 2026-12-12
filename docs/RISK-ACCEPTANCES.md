@@ -26,6 +26,7 @@ repository: a list of known weaknesses is a map for an attacker.
 | RA-001 | AZU-0012 storage network default action is Allow | Critical | 3 storage accounts | 2 × 5 = 10 | @moniquecarter | 2026-11-01 | 2026-11-15 |
 | RA-002 | AZU-0061 infrastructure encryption not enabled | Medium | 3 storage accounts | 1 × 3 = 3 | @moniquecarter | 2026-11-01 | 2026-11-15 |
 | RA-003 | AZU-0058 storage not geo-redundant | Low | 3 storage accounts | 2 × 2 = 4 | @moniquecarter | 2026-11-01 | 2026-11-15 |
+| RA-004 | Defender for Storage plan set to Free (below the course activation baseline) | Medium | subscription (all storage accounts) | 2 × 3 = 6 | @moniquecarter | 2026-12-12 | 2026-12-26 |
 
 Resources, by Terraform address:
 `stages/03-evidence-store`: `azurerm_storage_account.evidence`, `azurerm_storage_account.func_internal`;
@@ -113,6 +114,44 @@ with the enclave's availability requirement.
 
 ---
 
+## RA-004: Defender for Storage plan set to Free
+
+**Finding.** Not a scanner finding: a deliberate step below the course's activation
+baseline. Stage 02 no longer keeps the `StorageAccounts` Defender plan at Standard
+(`baseline_plans` in `stages/02-activation/variables.tf`); removing it sets the plan back
+to Free. Defender for Key Vault stays at Standard.
+
+**Why.** The plan bills per storage account after its 30-day trial (enabled 2026-10-17,
+trial ended about 2026-11-16). At list price, about $10 per account per month, the
+sandbox's accounts cost several times its $10/month budget. The decision was due by
+2026-11-15 and was made late, so the plan billed from the end of the trial until this
+change was applied.
+
+**What is lost.** Defender's storage threat detection: alerts on unusual access patterns,
+access from suspicious locations, and malware upload detection.
+
+**Compensating controls.**
+- Blob access logs (read, write, delete) from every storage account to `law-grc-sandbox`,
+  kept in place by the own policy `hbai-dine-blob-access-logs`.
+- The tripwire (`stages/01-foundation/tripwire.tf`): hourly alert on any write or delete
+  by a caller other than the remediation identity.
+- `cge-deny-public-blob` (Deny), shared keys disabled on the evidence store, and WORM
+  immutability on the `reports` container.
+- Defender for Cloud's free Foundational CSPM keeps producing storage recommendations,
+  which the collector still captures.
+
+**Residual risk.** Malicious reads with a valid identity are logged but not flagged
+automatically; someone has to query the logs. Likelihood stays at 2 because the accounts
+hold no regulated data and every data-plane request needs an Entra ID token (except the
+Functions runtime accounts, RA-001).
+
+**Exit criteria.** Turn the plan back on (re-add `StorageAccounts` to `baseline_plans`) for
+any account that holds regulated research data. The research enclave budgets for it.
+
+**Mappings.** NIST 800-53 SI-4, RA-5 · CSF 2.0 DE.CM, DE.AE
+
+---
+
 ## Not accepted: fixed in Azure, still reported by the scanner
 
 ### AZU-0057: Storage logging not enabled (Medium, 3 storage accounts)
@@ -159,3 +198,4 @@ compliance is the verification.
 |---|---|
 | 2026-11-01 | RA-001 to RA-003 accepted after the Prowler IaC baseline. Fixed in the same pass: AZU-0004 (HTTPS-only on both Function Apps), and the plaintext keys in local plan files (deleted). |
 | 2026-11-01 | AZU-0057 fixed by `hbai-dine-blob-access-logs` (audit, escalate, remediate: 5 of 5 Compliant); recorded as a scanner limitation. RA-001 compensating controls updated to include blob access logs. |
+| 2026-12-12 | RA-004 accepted: Defender for Storage set to Free for cost. |

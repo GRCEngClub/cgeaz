@@ -180,7 +180,8 @@ would fire on every CI run. A 30-day calibration before deploy found three calle
 the owner (deploys and labs), the remediation identity (excluded), and Microsoft
 Defender writing Defender for Storage settings when a new storage account appears. That
 last one is kept, not excluded: it only follows a storage account being created, and an
-unknown principal changing security settings is what a tripwire is for.
+unknown principal changing security settings is what a tripwire is for. (With Defender for
+Storage set to Free under RA-004, that caller is no longer expected.)
 
 **This fork: both loops had to be repaired before they worked.**
 
