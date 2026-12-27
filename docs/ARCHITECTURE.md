@@ -140,7 +140,7 @@ remediation-task approval.
 
 **The pipeline on itself.** The compliance gate (`.github/workflows/gate.yml`) runs
 `terraform plan` per stage on every PR and refuses plans that break the repo's own
-standard (`policy/*.rego`: no public blob, no shared keys, no broad roles). Drift
+standard (`policy/main/*.rego`: no public blob, no shared keys, no broad roles). Drift
 detection (`drift.yml`) plans nightly with `-detailed-exitcode` and opens an issue
 when reality has moved away from code; the KQL tripwire in Log Analytics answers the
 other direction — who has been touching reality.
