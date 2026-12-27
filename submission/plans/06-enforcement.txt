@@ -1,0 +1,12 @@
+Acquiring state lock. This may take a few moments...
+data.terraform_remote_state.foundation: Reading...
+data.terraform_remote_state.foundation: Read complete after 0s
+azurerm_role_assignment.remediation_storage[0]: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/roleAssignments/ed08997b-2946-5f0d-8855-a47257203754]
+azurerm_policy_definition.fix_public_blob: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-fix-public-blob]
+azurerm_management_group_policy_assignment.fix_public_blob: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyAssignments/cge-fix-public-blob]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

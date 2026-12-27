@@ -76,6 +76,16 @@ resource "azurerm_cosmosdb_sql_container" "mappings" {
   partition_key_paths = ["/frameworkId"]
 }
 
+# keyvaults: one document per vault per collection run. Partitioned by subscription
+# so a second FAFO subscription lands as a new partition with no reshaping.
+resource "azurerm_cosmosdb_sql_container" "keyvaults" {
+  name                = "keyvaults"
+  resource_group_name = local.evidence_rg
+  account_name        = azurerm_cosmosdb_account.evidence.name
+  database_name       = azurerm_cosmosdb_sql_database.grc.name
+  partition_key_paths = ["/subscriptionId"]
+}
+
 # --- Evidence artifact storage: WORM reports container, zero shared keys. ---
 
 resource "azurerm_storage_account" "evidence" {

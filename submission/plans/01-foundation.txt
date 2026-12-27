@@ -1,0 +1,26 @@
+Acquiring state lock. This may take a few moments...
+data.azurerm_subscription.current: Reading...
+azurerm_management_group.grc: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc]
+azurerm_resource_group.sandbox: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-sandbox-dev]
+azurerm_resource_group.evidence: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev]
+data.azurerm_subscription.current: Read complete after 1s [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372]
+azurerm_user_assigned_identity.remediation: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-sandbox-dev/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-grc-remediation-dev]
+azurerm_log_analytics_workspace.grc: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-sandbox-dev/providers/Microsoft.OperationalInsights/workspaces/law-grc-sandbox]
+azurerm_log_analytics_saved_search.kv_secret_reads: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-sandbox-dev/providers/Microsoft.OperationalInsights/workspaces/law-grc-sandbox/savedSearches/cge-kv-secret-reads]
+azurerm_log_analytics_saved_search.failed_remediations: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-sandbox-dev/providers/Microsoft.OperationalInsights/workspaces/law-grc-sandbox/savedSearches/cge-failed-remediation-tasks]
+azurerm_management_group.sandbox: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox]
+azurerm_policy_definition.deny_public_blob: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-deny-public-blob]
+azurerm_policy_definition.storage_diagnostics: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-dine-storage-diagnostics]
+azurerm_role_assignment.remediation_monitoring: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/roleAssignments/a91d40a7-883e-dbee-534a-4dbf2eb7dbc9]
+azurerm_policy_definition.kv_purge_protection: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-audit-kv-purge-protection]
+azurerm_policy_definition.require_env_tag: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-require-env-tag-rg]
+azurerm_policy_definition.nsg_mgmt_ports: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-audit-nsg-mgmt-ports]
+azurerm_policy_definition.app_min_tls: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyDefinitions/cge-audit-app-min-tls]
+azurerm_management_group_policy_set_definition.grc_baseline: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policySetDefinitions/cge-grc-baseline]
+azurerm_management_group_policy_assignment.grc_baseline: Refreshing state... [id=/providers/Microsoft.Management/managementGroups/mg-grc-sandbox/providers/Microsoft.Authorization/policyAssignments/cge-grc-baseline]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

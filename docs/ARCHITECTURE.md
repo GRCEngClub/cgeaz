@@ -59,14 +59,15 @@ untouched and becomes change-managed.
 ```
  Defender for Cloud ──(assessments API)──▶ collector Function ──▶ Cosmos: assessments
        │                                   nightly 05:00 UTC          /subscriptionId
-       │                                   runId + collectedAt
+ Key Vault ARM ──(vault metadata)────────▶ same identity        ──▶ Cosmos: keyvaults
+       │                                   runId + collectedAt        /subscriptionId
   Azure Policy ──────────────────────────▶ compliance states (portal / KQL)
                                                                     │
-                 frameworks ◀── seed_frameworks.py (CSF 2.0 catalog) │
-                 mappings   ◀── the crosswalk, as data               │
+                 frameworks ◀── seed_frameworks.py + seed_federal.py │
+                 mappings   ◀── the 800-53 crosswalk, as data        │
                                                                     ▼
                                            reporting Function ◀── reads Cosmos ONLY
-                                           POA&M daily (xlsx+json), SAR weekly (md)
+                                           POA&M daily, SAR weekly, OSCAL SSP weekly
                                                                     │
                                                                     ▼
                                            WORM `reports` container (immutable blob)
@@ -92,6 +93,7 @@ Three rules make this defensible:
 | `assessments` | `/subscriptionId` | Every query the reports run is "this subscription, this run". A second and third subscription land as new partitions with no reshaping — the scale-by-scope requirement in the capstone brief. |
 | `frameworks` | `/frameworkId` | A catalog is read whole, one framework at a time. |
 | `mappings` | `/frameworkId` | The crosswalk is queried per target framework when a report resolves which controls an assessment satisfies. |
+| `keyvaults` | `/subscriptionId` | Same query shape as assessments: this subscription, this run. A second FAFO subscription is a new partition. |
 
 Document IDs in `assessments` are a hash of `assessmentId|resourceId`, so a re-run
 upserts rather than duplicates; lineage comes from `runId` and `collectedAt` on every
@@ -107,7 +109,7 @@ an OIDC federation, and every identity's roles are a whitelist of its job.
 |---|---|---|---|---|
 | **Deployer** (you) | `az login` user | Owner on the subscription; Storage Blob Data Contributor on the evidence account; Cosmos Data Contributor | Apply stages, seed frameworks, prove WORM | Nothing is automated through this identity |
 | **Remediation** `id-grc-remediation-<env>` | User-assigned MI | Monitoring Contributor (sandbox MG); Storage Account Contributor (sandbox MG) *only* when `remediation_mode != audit` | Create diagnostic settings; flip `allowBlobPublicAccess` | Create, delete, or read data from anything |
-| **Collector** `func-grc-collectors-*` | System-assigned MI | Security Reader (subscription); Cosmos Built-in Data Contributor (evidence account) | Read Defender assessments; write evidence | Change posture; write reports |
+| **Collector** `func-grc-collectors-*` | System-assigned MI | Security Reader (subscription); Key Vault Reader (subscription); Cosmos Built-in Data Contributor (evidence account) | Read Defender assessments and Key Vault metadata; write evidence | Change posture; read secret values; write reports |
 | **Reporter** `func-grc-reporting-*` | System-assigned MI | Cosmos Built-in Data Reader; Storage Blob Data Contributor (`reports`) | Read evidence; write immutable reports | Read live platform data; write evidence |
 | **CI** (your fork's gate + drift) | GitHub OIDC federation, fork-scoped | Contributor at `mg-grc`; Storage Blob Data Contributor on the state resource group (hardening to a plan-only custom role is a documented exercise) | `terraform plan`, conftest | Write RBAC; hold a secret — there is none |
 
@@ -147,10 +149,64 @@ other direction — who has been touching reality.
 
 ## 5. Where this starter stops and yours begins
 
-The rubric grades the pipeline, not the estate (`seed-estate.sh` gives you material
-to find). At minimum your fork must add one policy or control of your own, correctly
-effected and mapped in `CONTROLS.md`, and this document should gain a section for it:
-what it checks, which identity acts, what its blast radius is, and why you chose its
-effect. Good candidates the seeded estate leaves lying around: management ports open
-to the internet, Key Vaults without purge protection, workload identities holding
-Contributor, resources missing an owner tag.
+This fork takes the Federal track. The FAFO federal pilot asked for machine-readable
+800-53 artifacts, so the pipeline keeps collect-once and adds a Rev 5 catalog, a
+FedRAMP Moderate profile pointer, and an OSCAL SSP. CSF 2.0 documents stay; the SSP
+reads the 800-53 crosswalk.
+
+### Framework choice
+
+FedRAMP Moderate shape means the SSP imports the official Moderate profile, sets
+`security-sensitivity-level` to moderate, and writes implemented-requirement rows
+for the 800-53 controls this pipeline can evidence. It is not a FedRAMP
+authorization package.
+
+### Policies added
+
+All three are Audit, assigned through the existing `cge-grc-baseline` initiative at
+`mg-grc-sandbox`. Effect is parameterized so escalation is a reviewed variable
+change. None of them remediates, so they do not widen the remediation identity.
+
+| Policy | Alias | Why Audit |
+|---|---|---|
+| `cge-audit-kv-purge-protection` | `Microsoft.KeyVault/vaults/enablePurgeProtection` | Purge protection cannot be turned off once enabled |
+| `cge-audit-app-min-tls` | `Microsoft.Web/sites/siteConfig.minTlsVersion` | Inventory first; the seed app is deliberately TLS 1.0 |
+| `cge-audit-nsg-mgmt-ports` | NSG `securityRules` access/direction/source/port aliases | Records 22/3389 from Internet without dropping traffic |
+
+Blast radius for each definition is in the comment block above the resource in
+`stages/01-foundation/policies.tf`. Rollback is set the matching `*_policy_effect`
+variable to `Disabled` and apply.
+
+### Key Vault collector
+
+The collector Function App gained a second sweep: list vaults, read configuration,
+write `keyvaults`. Same identity as the assessments collector, plus **Key Vault
+Reader** at subscription scope. That role reads vault metadata; it cannot read
+secret values.
+
+`keyvaults` is partitioned by `/subscriptionId`, the same contract as
+`assessments`. Reports already query "this subscription, this run"; a second FAFO
+subscription becomes a new partition.
+
+Document IDs are a hash of the vault resource ID. Re-runs upsert. Lineage is
+`runId` + `collectedAt`. Finding types (`purge-protection-disabled`,
+`rbac-authorization-disabled`, `public-network-enabled`) join to `mappings`.
+
+### KQL
+
+`queries/kv-secret-reads.kql` asks who read Key Vault secrets if they are a human
+UPN. `queries/failed-remediation-tasks.kql` asks which policy remediations failed.
+Both are saved searches on `law-grc-sandbox`. Key Vault audit logs have to be
+routed to that workspace before the first query returns rows.
+
+### Reporting
+
+The reporter still cannot call live APIs. It now also writes a weekly OSCAL 1.1.2
+SSP that pins the latest assessments `runId` and keyvaults `runId`, joins findings
+through `mappings`, and lands in the WORM `reports` container.
+
+### Function region
+
+Stages 03 and 04 default `functions_location` to `westus3` in this subscription.
+Consumption (Y1) quota is regional; `westus3` is where these Function Apps actually
+run.

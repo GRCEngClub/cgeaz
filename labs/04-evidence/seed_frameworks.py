@@ -8,7 +8,7 @@ Run once after deploying stages/03-evidence-store:
         python3 seed_frameworks.py
 
 Authenticates as YOU (az login) — the deployer's Cosmos data role comes from the stage.
-The mappings container gets its crosswalk rows in Domain 5's lab.
+The mappings container and the 800-53 Rev 5 catalog are seeded by seed_federal.py.
 """
 
 import os

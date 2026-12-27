@@ -1,0 +1,1193 @@
+{
+  "system-security-plan": {
+    "uuid": "2223bfa8-4e84-54cc-b982-d9577fd80ebb",
+    "metadata": {
+      "title": "FAFO Azure sandbox \u2014 FedRAMP Moderate shape SSP",
+      "last-modified": "2026-12-27T19:12:21.548227+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "roles": [
+        {
+          "id": "grc-engineer",
+          "title": "GRC Engineer"
+        }
+      ],
+      "remarks": "Generated from the evidence store only. assessments runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; keyvaults runId=c3211c15-b14f-4018-87ef-547b9a0d939c."
+    },
+    "import-profile": {
+      "href": "https://raw.githubusercontent.com/GSA/fedramp-automation/master/dist/content/rev5/baselines/json/FedRAMP_rev5_MODERATE-baseline_profile.json"
+    },
+    "system-characteristics": {
+      "system-ids": [
+        {
+          "id": "fafo-azure-sandbox"
+        }
+      ],
+      "system-name": "FAFO Azure sandbox",
+      "description": "Single-subscription sandbox standing in for FAFO's Azure estate. Evidence is collected once and crosswalked to NIST SP 800-53 Rev 5.",
+      "security-sensitivity-level": "moderate",
+      "system-information": {
+        "information-types": [
+          {
+            "uuid": "a290cb00-f5a1-5540-8d49-50bd51c2d450",
+            "title": "Sandbox operational telemetry",
+            "description": "Configuration and assessment evidence for the sandbox."
+          }
+        ]
+      },
+      "status": {
+        "state": "operational"
+      },
+      "authorization-boundary": {
+        "description": "Azure subscription governed under mg-grc-sandbox."
+      }
+    },
+    "system-implementation": {
+      "users": [
+        {
+          "uuid": "37af4e4a-5704-51ea-b160-600cbcce4e15",
+          "role-ids": [
+            "grc-engineer"
+          ]
+        }
+      ]
+    },
+    "control-implementation": {
+      "description": "Implementation statements are derived from stored assessments, Key Vault configuration documents, and the 800-53 crosswalk.",
+      "implemented-requirements": [
+        {
+          "uuid": "5e720a34-1bc7-518f-811f-3eb6c9a8716a",
+          "control-id": "ac-2",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "ac-2_stmt",
+              "uuid": "fe374b26-e724-55e8-8717-d22171ea9e12",
+              "remarks": "2 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#358d8986-2f3f-54c3-ad58-4e6f9ba1d34e",
+              "rel": "evidence"
+            },
+            {
+              "href": "#ba1cfa40-0415-5b46-aa2e-21c3a4886495",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "05b15b07-b66f-53a1-9121-be6c997b37a0",
+          "control-id": "ac-3",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "ac-3_stmt",
+              "uuid": "9d955e8b-79ba-5a50-88d7-7a4e09347365",
+              "remarks": "3 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#9c09071d-9ea7-5ec3-a68d-ca29329122ed",
+              "rel": "evidence"
+            },
+            {
+              "href": "#c2ed677a-6b34-5b9a-8222-a30312c8c023",
+              "rel": "evidence"
+            },
+            {
+              "href": "#c58fa1f3-4452-58b6-b33c-e877e918a5b5",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "3c1d7c7b-00ec-5f19-85b5-706844519b08",
+          "control-id": "ac-6",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "ac-6_stmt",
+              "uuid": "32fb3dcd-3c8c-5c1b-924d-cceed111989a",
+              "remarks": "3 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#358d8986-2f3f-54c3-ad58-4e6f9ba1d34e",
+              "rel": "evidence"
+            },
+            {
+              "href": "#ba1cfa40-0415-5b46-aa2e-21c3a4886495",
+              "rel": "evidence"
+            },
+            {
+              "href": "#c58fa1f3-4452-58b6-b33c-e877e918a5b5",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "2ac25c94-ec89-5fb9-9c84-0d7599177189",
+          "control-id": "au-12",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "au-12_stmt",
+              "uuid": "b9eef094-7a73-5d2d-be79-1e9a8319bfca",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "899a90b7-0ed0-5a8b-acec-6da7f3797861",
+          "control-id": "au-2",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "au-2_stmt",
+              "uuid": "9de246fe-8ee4-5a69-902c-3d89466d6de6",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "6f85ded9-5362-52e6-a144-1acaad1a4b19",
+          "control-id": "au-6",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "au-6_stmt",
+              "uuid": "e374b97d-14e6-5a7b-9a68-81fb25f3fffa",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "8159fe55-aef1-5684-b39b-12e9e82de9ee",
+          "control-id": "cm-6",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "cm-6_stmt",
+              "uuid": "abfe7056-4af7-5f43-8764-eb32f9b06699",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "21ffa031-bc5f-5a90-b664-5a45ed57280a",
+          "control-id": "cm-7",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "cm-7_stmt",
+              "uuid": "4e3da159-2478-5a17-a2a3-fd5acb15826f",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "00a4192f-f5d9-5842-8aa4-03d3716ae430",
+          "control-id": "cp-9",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "cp-9_stmt",
+              "uuid": "aee444a3-03d6-59f8-866e-90a536500980",
+              "remarks": "1 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#24374b32-7f11-58b2-8cc1-105ed3a4edd6",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "feb75e22-774f-5192-bd66-94fa509b5ded",
+          "control-id": "ia-2",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "ia-2_stmt",
+              "uuid": "d9fc51e1-934e-5f58-ae0f-34bfad83b539",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "d623611b-8851-5e96-a27d-d15f6a7fb44b",
+          "control-id": "ra-5",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "ra-5_stmt",
+              "uuid": "8ccc0b59-ec84-5ff1-8e8e-59a6cc552ccb",
+              "remarks": "5 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#557dc61c-61ff-577c-98fd-bffc1a9f39c7",
+              "rel": "evidence"
+            },
+            {
+              "href": "#a86eb8d9-fba8-5fde-aca5-b7ffc71f8ab7",
+              "rel": "evidence"
+            },
+            {
+              "href": "#56216a79-5ceb-5815-bab3-636dc0214902",
+              "rel": "evidence"
+            },
+            {
+              "href": "#782aa7cb-ba64-54ff-8991-a0112878a382",
+              "rel": "evidence"
+            },
+            {
+              "href": "#538fa22c-02ca-5ee8-a8d4-5b566b8a99f8",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "181a2ec8-278d-5ea0-ba31-de81acf3db85",
+          "control-id": "sc-12",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "sc-12_stmt",
+              "uuid": "02d96f42-ce3e-5bdb-9f53-b66c6245ec0e",
+              "remarks": "1 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#24374b32-7f11-58b2-8cc1-105ed3a4edd6",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "41f985ee-2ddd-56df-80a8-5af14a49882d",
+          "control-id": "sc-13",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "sc-13_stmt",
+              "uuid": "27e1aca9-e813-5aef-86a0-807fbdba3d7b",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "ce915733-199c-5459-bc64-6ee838b6baea",
+          "control-id": "sc-28",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "planned"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "sc-28_stmt",
+              "uuid": "f0842bdc-bd5b-5cd4-9bb1-4e1b4725dceb",
+              "remarks": "No mapped observation in the pinned collection runs."
+            }
+          ],
+          "links": []
+        },
+        {
+          "uuid": "91e61372-dcdd-5a6a-bf1b-e49e9969e8e3",
+          "control-id": "sc-7",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "sc-7_stmt",
+              "uuid": "bb2e8a00-277b-5fa7-a304-4d1e9d7e950c",
+              "remarks": "3 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#9c09071d-9ea7-5ec3-a68d-ca29329122ed",
+              "rel": "evidence"
+            },
+            {
+              "href": "#c2ed677a-6b34-5b9a-8222-a30312c8c023",
+              "rel": "evidence"
+            },
+            {
+              "href": "#8e8d9945-8426-5902-a473-d650f8d5c8a9",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "93f51b57-8465-5f3e-ae4c-59dea186c026",
+          "control-id": "sc-8",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "sc-8_stmt",
+              "uuid": "20828805-5011-5b5f-a5cc-a998f2ec162d",
+              "remarks": "1 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#c920e1e5-66a2-5711-bed9-74cfb935080e",
+              "rel": "evidence"
+            }
+          ]
+        },
+        {
+          "uuid": "ecd0c078-d2f9-50d1-a9e4-998974b6cdad",
+          "control-id": "si-4",
+          "props": [
+            {
+              "name": "implementation-status",
+              "ns": "https://fedramp.gov/ns/oscal",
+              "value": "partial"
+            }
+          ],
+          "statements": [
+            {
+              "statement-id": "si-4_stmt",
+              "uuid": "d18e970e-682b-5a7b-9d50-0196864e66f6",
+              "remarks": "5 stored observation(s) currently map to this control."
+            }
+          ],
+          "links": [
+            {
+              "href": "#557dc61c-61ff-577c-98fd-bffc1a9f39c7",
+              "rel": "evidence"
+            },
+            {
+              "href": "#a86eb8d9-fba8-5fde-aca5-b7ffc71f8ab7",
+              "rel": "evidence"
+            },
+            {
+              "href": "#56216a79-5ceb-5815-bab3-636dc0214902",
+              "rel": "evidence"
+            },
+            {
+              "href": "#782aa7cb-ba64-54ff-8991-a0112878a382",
+              "rel": "evidence"
+            },
+            {
+              "href": "#538fa22c-02ca-5ee8-a8d4-5b566b8a99f8",
+              "rel": "evidence"
+            }
+          ]
+        }
+      ]
+    },
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "358d8986-2f3f-54c3-ad58-4e6f9ba1d34e",
+          "description": "There should be more than one owner assigned to subscriptions",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/a5b3646b1e8640166f38b7527dab5b6e",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=2c79b4af-f830-b61e-92b9-63dfa30f16e4; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "c920e1e5-66a2-5711-bed9-74cfb935080e",
+          "description": "Function App should only be accessible over HTTPS",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/92b4e154fd49b6ab46c97fc4c05db68a",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=cb0acdc6-0846-fd48-debe-9905af151b6d; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/sites/func-grc-collectors-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "557dc61c-61ff-577c-98fd-bffc1a9f39c7",
+          "description": "Microsoft Defender CSPM should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/1e527b6e3e3cb16c37a10fc2be2f7592",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=e0e431eb-22b3-4f34-ae0d-5ec229fc28e7; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "ba1cfa40-0415-5b46-aa2e-21c3a4886495",
+          "description": "Email notification to subscription owner for high severity alerts should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/8c2f7ecdb1d6cf8b49e1ce8a2000b5e6",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=9f97e78d-88ee-a48d-abe2-5ef12954e7ea; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "aa00446d-78a1-59c7-a00c-934d2432eb6c",
+          "description": "Subscriptions should have a contact email address for security issues",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/aaffdeadb2407ecf10fc639dfdcc78dd",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=77758c9d-8a56-5f54-6ff7-69a762ca6004; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "b7e79d48-2191-5332-87ed-33a5af779ec8",
+          "description": "Storage accounts should restrict network access using virtual network rules",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/61e4759d9b45f6363b1e79e866388e7c",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=ad4f3ff1-30eb-5042-16ed-27198f640b8d; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583"
+            }
+          ]
+        },
+        {
+          "uuid": "821a6afe-500a-581f-8b57-a11aee987da5",
+          "description": "Storage accounts should restrict network access using virtual network rules",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/8148e21fc71d2173bb8f8538b2eb5934",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=ad4f3ff1-30eb-5042-16ed-27198f640b8d; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559"
+            }
+          ]
+        },
+        {
+          "uuid": "36e30e88-8a45-5d6f-8ad2-8dd1011981a8",
+          "description": "Storage accounts should restrict network access using virtual network rules",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/3af8d9a2c2371656c03fa071381389af",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=ad4f3ff1-30eb-5042-16ed-27198f640b8d; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "58fe2675-703e-516c-a68c-92cf0222ee94",
+          "description": "Storage accounts should restrict network access using virtual network rules",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/d621310f3529e85df0df6852a0cbd928",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=ad4f3ff1-30eb-5042-16ed-27198f640b8d; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "a86eb8d9-fba8-5fde-aca5-b7ffc71f8ab7",
+          "description": "Microsoft Defender for Resource Manager should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/7df9a84ba04eb7646a0e0119ad89b8e3",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=f0fb2a7e-16d5-849f-be57-86db712e9bd0; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "d189a2a0-d8c2-525f-86c8-02dee96d8adc",
+          "description": "Azure Cosmos DB accounts should have firewall rules",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/fbcb33f8b816987200ac666256fbdd0d",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=276b1952-c364-852b-11e5-657f0fa34dc6; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "5a42a9e2-2f86-5729-ba24-caca181ee7fe",
+          "description": "Email notification for high severity alerts should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/5b1163c108b474b2bf39f1f905894757",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=3869fbd7-5d90-84e4-37bd-d9a7f4ce9a24; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "12503031-e5a7-5c8d-8397-35dc77fa9642",
+          "description": "Storage account should use a private link connection",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/5c549adea2b470b2eec8805d7d5e5828",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=cdc78c07-02b0-4af0-1cb2-cb7c672a8b0a; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583"
+            }
+          ]
+        },
+        {
+          "uuid": "fff39cd1-1368-5407-8f7f-dba4f7618914",
+          "description": "Storage account should use a private link connection",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/fa30b95f940885da48be19880d69abef",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=cdc78c07-02b0-4af0-1cb2-cb7c672a8b0a; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559"
+            }
+          ]
+        },
+        {
+          "uuid": "4d098e9f-a191-5525-86d9-9e22bbf5eeed",
+          "description": "Storage account should use a private link connection",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/d26d8e81d479f03ac5d7b86c3c3fad2a",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=cdc78c07-02b0-4af0-1cb2-cb7c672a8b0a; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "2604123a-0c1d-5c48-8244-1ba881939b8d",
+          "description": "Storage account should use a private link connection",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/0474e726ad28bc5ebd12e46545180c38",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=cdc78c07-02b0-4af0-1cb2-cb7c672a8b0a; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "56216a79-5ceb-5815-bab3-636dc0214902",
+          "description": "Microsoft Defender for Storage plan should be enabled with Malware Scanning and Sensitive Data Threat Detection",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/9623360dc42a450a518b364c7c791a8f",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=26f0d5bb-1398-49be-83c5-7161c2e39d8b; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "782aa7cb-ba64-54ff-8991-a0112878a382",
+          "description": "Microsoft Defender for App Service should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/cd117622d396785a4d4aad7aa3ac0e9e",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0876ef51-fee7-449d-ba1e-f2662c7e43c6; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "9c09071d-9ea7-5ec3-a68d-ca29329122ed",
+          "description": "Azure Cosmos DB should disable public network access",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/575c51c743cbd551869e28d521dd5f33",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=334a182c-7c2c-41bc-ae1e-55327891ab50; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "17d39f5c-d9fd-5bca-baf1-46a97a390c09",
+          "description": "CosmosDB accounts should use private link",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/02e485ecea25dcff956b32e94e534677",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=80dc29d6-9887-4071-a66c-e763376c2de3; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "14d661a5-9357-5e93-a345-27f48e227f78",
+          "description": "Storage accounts should prevent shared key access",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/53985c3d486dd8b2b343583044f1aa9c",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=3b363842-30f5-4056-980d-3a40fa5de8b3; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583"
+            }
+          ]
+        },
+        {
+          "uuid": "9b1ddd2e-ea6a-546f-9e36-9cb6c9f334fa",
+          "description": "Storage accounts should prevent shared key access",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/32a62b6fcd0cb77c1534954d97c29937",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=3b363842-30f5-4056-980d-3a40fa5de8b3; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559"
+            }
+          ]
+        },
+        {
+          "uuid": "864957c3-46ac-56ae-b4bd-599af7f31a69",
+          "description": "Storage accounts should prevent shared key access",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/90698a2914614924a6068a5b88523161",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=3b363842-30f5-4056-980d-3a40fa5de8b3; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "53fb80d9-006b-52e0-9f78-2ce4b52ca491",
+          "description": "Log Analytics Workspaces should block non-Azure Active Directory based ingestion.",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/c46a1560b9f683c7cb4ca5258001b669",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=964349c3-52e3-be93-244e-fa3cc527f4c9; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.operationalinsights/workspaces/law-grc-sandbox"
+            }
+          ]
+        },
+        {
+          "uuid": "c2ed677a-6b34-5b9a-8222-a30312c8c023",
+          "description": "Log Analytics workspaces should block log ingestion and querying from public networks",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/cdd2d8caa2797f2988ca5afdf178eb5c",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=f57c1677-d9cc-0b2a-4237-8f17f8239c4b; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.operationalinsights/workspaces/law-grc-sandbox"
+            }
+          ]
+        },
+        {
+          "uuid": "65d650a7-b276-5eb1-871d-827d2b7d5894",
+          "description": "Azure Monitor solution 'Security and Audit' must be deployed",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/4efb73db4d69e50828aba4066c3c25b2",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c22fa4a-e5eb-5b1b-de7c-06c974127e24; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "6ca194e1-d020-5ad3-8c83-6dfa638dbc0f",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/2a077206c4f0a99cd102f5a0481b015d",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/virtualmachines"
+            }
+          ]
+        },
+        {
+          "uuid": "da1113e2-515f-578e-87cf-d17968418822",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/c3d9d9159eaf66ab90bd58be30dc0c77",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/sqlservervirtualmachines"
+            }
+          ]
+        },
+        {
+          "uuid": "6b716eb4-3f59-5076-939c-164e3aaa0ad3",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/8256190c3c46100015cdcb14e54522d1",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/sqlservers"
+            }
+          ]
+        },
+        {
+          "uuid": "f8eb1ee5-17ae-50ca-bbef-7cf9a118a246",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/cada914b99ffd2b5932883103d3e7aa4",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/opensourcerelationaldatabases"
+            }
+          ]
+        },
+        {
+          "uuid": "b2a415a7-2b80-57bb-a210-df4cefb986b7",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/130a751e1d76ddbc04ea33c2de278f91",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/cosmosdbs"
+            }
+          ]
+        },
+        {
+          "uuid": "ddfac1ff-4c7f-54a9-a9bd-b9da970e2bcd",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/7bc83c3a1056ec5b7b3b025cfdb6a2cf",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/containers"
+            }
+          ]
+        },
+        {
+          "uuid": "3396f92f-e0a3-592d-b8c6-ac301543a622",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/2c5db9cd76c38e9e943268c97bd62bf8",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/cloudposture"
+            }
+          ]
+        },
+        {
+          "uuid": "e95c1b36-8b1e-52dc-bc6d-43e36d243765",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/d5b93d7765ccaad4d25a9811d795d726",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/arm"
+            }
+          ]
+        },
+        {
+          "uuid": "5f35cac7-8850-5fc9-88b9-74ec0c3b33f1",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/b0ca76b0865a0d6b8eb300ec2e47524d",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/appservices"
+            }
+          ]
+        },
+        {
+          "uuid": "7c9fef1f-ca5a-56c7-9aee-91a8dccf7bf7",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/3023d71dca6a662c6481ce436197ac83",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/api"
+            }
+          ]
+        },
+        {
+          "uuid": "4f014621-ccd1-51fa-9526-0e97fa952a3b",
+          "description": "Security Center standard pricing tier should be selected",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/1bd8494d4d01e77ab25c2e1e3a3d536f",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=0c176944-befa-3def-f44b-560699988734; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/ai"
+            }
+          ]
+        },
+        {
+          "uuid": "92500963-6496-5724-8317-98e43a755e28",
+          "description": "Audit resource location matches resource group location",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/e5731c016c389aede4338e6266ea92d3",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=35acf108-84bf-3626-97ee-67a361d32006; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/sites/func-grc-collectors-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "ee3cea42-f7d7-5f07-9475-98b633c8f0f6",
+          "description": "Audit resource location matches resource group location",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/577d430b5e1471d4dfb69009ed36b8e8",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=35acf108-84bf-3626-97ee-67a361d32006; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/serverfarms/asp-grc-collectors-dev"
+            }
+          ]
+        },
+        {
+          "uuid": "682d6fe2-9f1f-5acf-b388-b7bcd197153b",
+          "description": "Audit resource location matches resource group location",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/423cb7cab8b88fce4e550851d632495e",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=35acf108-84bf-3626-97ee-67a361d32006; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "cfead332-93ae-5a94-8e1a-febaf85c4dc9",
+          "description": "Audit resource location matches resource group location",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/e10acc92ea51a26f8a93f67b75a2e013",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=35acf108-84bf-3626-97ee-67a361d32006; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "7e73fce8-d604-55d3-9eee-3caee4542074",
+          "description": "Audit resource location matches resource group location",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/d484b7488d1632d6ce7862f83ebc58f4",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=35acf108-84bf-3626-97ee-67a361d32006; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz"
+            }
+          ]
+        },
+        {
+          "uuid": "4b161742-1877-5661-b21a-30d26f60a60e",
+          "description": "Azure subscriptions should have a log profile for Activity Log",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/86dd98b7407ffa0f0d9422bec033daa3",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=5fe196e2-22c7-5e40-378f-be94baa6ba5e; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "108ecfc8-c914-570f-8a7e-91cf4dbb8cb1",
+          "description": "Azure Monitor should collect activity logs from all regions",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/28285c97d0b1a8792a791accdbcd20e1",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=991e6240-afac-2bad-600f-86da94fd9269; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "8d3a0b71-04c9-5483-8582-ff84e73757e5",
+          "description": "An activity log alert should exist for specific Policy operations",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/a8f8218f1a2d5f8f1cea651e752ec5d4",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=83c16401-b71c-b1e4-1b30-bf478bd08568; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "538fa22c-02ca-5ee8-a8d4-5b566b8a99f8",
+          "description": "Microsoft Defender for Azure Cosmos DB should be enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/c692210d20d048bf29b2e6ede743196a",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=787b7b02-2a92-9485-46a3-009afe4a6bf1; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "d49e463d-28d3-5f94-865c-88c6316abeaa",
+          "description": "An activity log alert should exist for specific Administrative operations",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:25.681509+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://assessments/f646aa68e9684ae94a67e1a7d9dd8846",
+              "description": "runId=93d58d77-322f-47d2-97ac-f88ec87ec96d; assessmentId=109201d2-1f48-78e5-eaa3-1d7f9c879786; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372"
+            }
+          ]
+        },
+        {
+          "uuid": "24374b32-7f11-58b2-8cc1-105ed3a4edd6",
+          "description": "kv-fafo-b82055: purge-protection-disabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:39.734293+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://keyvaults/74ebaaf1becf401a616e02e3d15bbf88",
+              "description": "runId=c3211c15-b14f-4018-87ef-547b9a0d939c; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-fafo-prod/providers/Microsoft.KeyVault/vaults/kv-fafo-b82055"
+            }
+          ]
+        },
+        {
+          "uuid": "c58fa1f3-4452-58b6-b33c-e877e918a5b5",
+          "description": "kv-fafo-b82055: rbac-authorization-disabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:39.734293+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://keyvaults/74ebaaf1becf401a616e02e3d15bbf88",
+              "description": "runId=c3211c15-b14f-4018-87ef-547b9a0d939c; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-fafo-prod/providers/Microsoft.KeyVault/vaults/kv-fafo-b82055"
+            }
+          ]
+        },
+        {
+          "uuid": "8e8d9945-8426-5902-a473-d650f8d5c8a9",
+          "description": "kv-fafo-b82055: public-network-enabled",
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-12-27T19:11:39.734293+00:00",
+          "relevant-evidence": [
+            {
+              "href": "cosmos://keyvaults/74ebaaf1becf401a616e02e3d15bbf88",
+              "description": "runId=c3211c15-b14f-4018-87ef-547b9a0d939c; resourceId=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-fafo-prod/providers/Microsoft.KeyVault/vaults/kv-fafo-b82055"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

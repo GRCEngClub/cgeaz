@@ -1,0 +1,476 @@
+{
+  "runId": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+  "collectedAt": "2026-12-27T19:11:25.681509+00:00",
+  "items": [
+    {
+      "poamId": "POAM-20261227-001",
+      "weakness": "There should be more than one owner assigned to subscriptions",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-002",
+      "weakness": "Function App should only be accessible over HTTPS",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/sites/func-grc-collectors-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-003",
+      "weakness": "Microsoft Defender CSPM should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-004",
+      "weakness": "Email notification to subscription owner for high severity alerts should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-005",
+      "weakness": "Subscriptions should have a contact email address for security issues",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-006",
+      "weakness": "Storage accounts should restrict network access using virtual network rules",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-007",
+      "weakness": "Storage accounts should restrict network access using virtual network rules",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-008",
+      "weakness": "Storage accounts should restrict network access using virtual network rules",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-009",
+      "weakness": "Storage accounts should restrict network access using virtual network rules",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-010",
+      "weakness": "Microsoft Defender for Resource Manager should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-011",
+      "weakness": "Azure Cosmos DB accounts should have firewall rules",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-012",
+      "weakness": "Email notification for high severity alerts should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-013",
+      "weakness": "Storage account should use a private link connection",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-014",
+      "weakness": "Storage account should use a private link connection",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-015",
+      "weakness": "Storage account should use a private link connection",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-016",
+      "weakness": "Storage account should use a private link connection",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-017",
+      "weakness": "Microsoft Defender for Storage plan should be enabled with Malware Scanning and Sensitive Data Threat Detection",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-018",
+      "weakness": "Microsoft Defender for App Service should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-019",
+      "weakness": "Azure Cosmos DB should disable public network access",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-020",
+      "weakness": "CosmosDB accounts should use private link",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-021",
+      "weakness": "Storage accounts should prevent shared key access",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-tfstate/providers/microsoft.storage/storageaccounts/stgrctfstateb8205583",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-022",
+      "weakness": "Storage accounts should prevent shared key access",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.storage/storageaccounts/stgrcseed18559",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-023",
+      "weakness": "Storage accounts should prevent shared key access",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-024",
+      "weakness": "Log Analytics Workspaces should block non-Azure Active Directory based ingestion.",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.operationalinsights/workspaces/law-grc-sandbox",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-025",
+      "weakness": "Log Analytics workspaces should block log ingestion and querying from public networks",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-sandbox-dev/providers/microsoft.operationalinsights/workspaces/law-grc-sandbox",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-026",
+      "weakness": "Azure Monitor solution 'Security and Audit' must be deployed",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-027",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/virtualmachines",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-028",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/sqlservervirtualmachines",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-029",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/sqlservers",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-030",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/opensourcerelationaldatabases",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-031",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/cosmosdbs",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-032",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/containers",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-033",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/cloudposture",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-034",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/arm",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-035",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/appservices",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-036",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/api",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-037",
+      "weakness": "Security Center standard pricing tier should be selected",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/microsoft.security/pricings/ai",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-038",
+      "weakness": "Audit resource location matches resource group location",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/sites/func-grc-collectors-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-039",
+      "weakness": "Audit resource location matches resource group location",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.web/serverfarms/asp-grc-collectors-dev",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-040",
+      "weakness": "Audit resource location matches resource group location",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcfuncr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-041",
+      "weakness": "Audit resource location matches resource group location",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.storage/storageaccounts/stgrcevidr6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-042",
+      "weakness": "Audit resource location matches resource group location",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourcegroups/rg-grc-evidence-dev/providers/microsoft.documentdb/databaseaccounts/cosmos-grc-evidence-r6ihzz",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-043",
+      "weakness": "Azure subscriptions should have a log profile for Activity Log",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-044",
+      "weakness": "Azure Monitor should collect activity logs from all regions",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-045",
+      "weakness": "An activity log alert should exist for specific Policy operations",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-046",
+      "weakness": "Microsoft Defender for Azure Cosmos DB should be enabled",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    },
+    {
+      "poamId": "POAM-20261227-047",
+      "weakness": "An activity log alert should exist for specific Administrative operations",
+      "resourceId": "/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372",
+      "severity": "Medium",
+      "detectedRun": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "scheduledCompletion": "2027-03-27",
+      "owner": "resource-group owner tag",
+      "status": "Open"
+    }
+  ]
+}

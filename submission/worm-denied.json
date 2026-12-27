@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-12-27T19:14:24.583382+00:00",
+  "storageAccount": "stgrcevids0mdnm",
+  "container": "reports",
+  "blob": "worm-test-capstone.txt",
+  "operation": "delete",
+  "exitCode": 1,
+  "blocked": true,
+  "error": "ERROR: This operation is not permitted as the blob is immutable due to a policy.\nRequestId:26f3e35c-501e-0011-3b36-96d71e000000\nTime:2026-12-27T19:14:24.4281667Z\nErrorCode:BlobImmutableDueToPolicy"
+}

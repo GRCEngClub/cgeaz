@@ -1,0 +1,28 @@
+Acquiring state lock. This may take a few moments...
+data.azurerm_subscription.current: Reading...
+azurerm_security_center_subscription_pricing.baseline["StorageAccounts"]: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Security/pricings/StorageAccounts]
+azurerm_security_center_subscription_pricing.baseline["KeyVaults"]: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Security/pricings/KeyVaults]
+data.azurerm_subscription.current: Read complete after 0s [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372]
+azurerm_subscription_policy_assignment.nist_csf_20: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Authorization/policyAssignments/nist-csf-20]
+data.azapi_resource.pricing["KeyVaults"]: Reading...
+data.azapi_resource.pricing["StorageAccounts"]: Reading...
+data.azapi_resource.pricing["StorageAccounts"]: Read complete after 1s [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Security/pricings/StorageAccounts]
+data.azapi_resource.pricing["KeyVaults"]: Read complete after 1s [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Security/pricings/KeyVaults]
+
+Changes to Outputs:
+  ~ activation_needed  = {
+      - KeyVaults = "Free"
+    }
+  ~ current_plan_tiers = {
+      ~ KeyVaults       = "Free" -> "Standard"
+        # (1 unchanged attribute hidden)
+    }
+
+You can apply this plan to save these new output values to the Terraform
+state, without changing any real infrastructure.
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.
+Releasing state lock. This may take a few moments...

@@ -1,0 +1,19 @@
+Acquiring state lock. This may take a few moments...
+data.terraform_remote_state.evidence: Reading...
+data.terraform_remote_state.foundation: Reading...
+random_string.suffix: Refreshing state... [id=vuijkl]
+data.terraform_remote_state.foundation: Read complete after 0s
+data.terraform_remote_state.evidence: Read complete after 0s
+data.azurerm_storage_account.evidence: Reading...
+azurerm_service_plan.reporting: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Web/serverFarms/asp-grc-reporting-dev]
+azurerm_storage_account.func_internal: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcrptvuijkl]
+data.azurerm_storage_account.evidence: Read complete after 0s [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm]
+azurerm_linux_function_app.reporting: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Web/sites/func-grc-reporting-vuijkl]
+azurerm_role_assignment.reporter_blob_write: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm/providers/Microsoft.Authorization/roleAssignments/7a7a2464-ae35-aa1a-1eb6-0f7d200f84dd]
+azurerm_cosmosdb_sql_role_assignment.reporter_cosmos_read: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlRoleAssignments/f8510f2f-7eff-9a42-975e-f6fd1ed4cbeb]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

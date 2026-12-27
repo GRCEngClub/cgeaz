@@ -1,0 +1,29 @@
+{
+  "capturedAt": "2026-12-27T19:14:30.122992+00:00",
+  "note": "History starts after the 2026-12-27 rebuild. Nightly timers remain armed. Collector upserts on deterministic IDs, so only the latest runId remains on each document. An earlier hand run at 18:59Z wrote 85 assessments and was overwritten by the 19:11Z run.",
+  "schedulesUtc": {
+    "collect": "05:00 daily",
+    "poam": "06:00 daily",
+    "sar": "07:00 Mondays",
+    "ssp": "07:30 Mondays",
+    "drift": "08:00 daily"
+  },
+  "assessments": [
+    {
+      "runId": "93d58d77-322f-47d2-97ac-f88ec87ec96d",
+      "collectedAt": "2026-12-27T19:11:25.681509+00:00"
+    }
+  ],
+  "keyvaults": [
+    {
+      "runId": "c3211c15-b14f-4018-87ef-547b9a0d939c",
+      "collectedAt": "2026-12-27T19:11:39.734293+00:00"
+    }
+  ],
+  "counts": {
+    "assessments": 85,
+    "keyvaults": 1,
+    "frameworks": 26,
+    "mappings": 10
+  }
+}

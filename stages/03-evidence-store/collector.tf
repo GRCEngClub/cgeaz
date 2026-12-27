@@ -62,6 +62,14 @@ resource "azurerm_role_assignment" "collector_security_reader" {
   principal_id         = azurerm_linux_function_app.collectors.identity[0].principal_id
 }
 
+# Key Vault Reader: vault metadata only (purge protection, RBAC, network).
+# Cannot read secret values, cannot change vault configuration.
+resource "azurerm_role_assignment" "collector_keyvault_reader" {
+  scope                = "/subscriptions/${local.subscription}"
+  role_definition_name = "Key Vault Reader"
+  principal_id         = azurerm_linux_function_app.collectors.identity[0].principal_id
+}
+
 # Cosmos data-plane write. "Cosmos DB Built-in Data Contributor" (00000000-0000-0000-0000-000000000002)
 # is a Cosmos-native data-plane role, not an ARM role — control plane vs data plane, again.
 resource "azurerm_cosmosdb_sql_role_assignment" "collector_cosmos_write" {

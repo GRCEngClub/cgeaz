@@ -56,15 +56,34 @@ docs/       setup guide, architecture, control mappings, validation log
 
 ## Capstone
 
-Your graded capstone is this pipeline, running in your subscription, from your fork,
-with your own modifications. Rubric and submission checklist: `docs/RUBRIC.md`
-(published with the course). Stage 5 is optional — extra credit if present, zero
-penalty if absent.
+This fork is the CGE-AZ capstone: the starter pipeline plus a Federal framework
+track. FAFO's federal pilot wants machine-readable NIST SP 800-53 artifacts, so
+evidence is collected once, crosswalked to 800-53 Rev 5, and reported as an OSCAL
+1.1.2 SSP in FedRAMP Moderate shape. CSF 2.0 stays in the store; adding a framework
+is a data change.
 
-The brief describes an estate far bigger than one free sandbox. `./seed-estate.sh`
-closes that gap: it deploys about a dozen cheap resources into your subscription,
-several deliberately misconfigured, so your discovery, assessments, and reports have
-real findings with real resource IDs. `./seed-estate.sh --teardown` removes them.
+What this fork adds beyond the starter:
+
+- Three Audit policies: Key Vault purge protection, App Service TLS 1.2, NSG SSH/RDP
+  from the internet
+- A Key Vault configuration collector and a `keyvaults` Cosmos container
+- Two FAFO KQL queries in `queries/`
+- An OSCAL SSP generator that reads Cosmos only
+- `submission/` as the evidence package the grader can read without Azure access
+
+Deploy order from an empty subscription is unchanged: bootstrap state, then stages
+01 → 02 → 03 → 04 → 06. Function apps in this subscription run in `westus3` because
+consumption quota is regional. After stage 03, seed catalogs:
+
+```bash
+export COSMOS_ENDPOINT=$(cd stages/03-evidence-store && terraform output -raw cosmos_endpoint)
+python3 labs/04-evidence/seed_frameworks.py
+python3 labs/04-evidence/seed_federal.py
+```
+
+Rubric: `docs/RUBRIC.md`. Stage 5 is optional. `./seed-estate.sh` plants the FAFO
+findings; `./seed-estate.sh --teardown` removes them after the score is back.
+Capture `submission/` before teardown — the grader cannot log in.
 
 ---
 

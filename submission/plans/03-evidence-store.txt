@@ -1,0 +1,29 @@
+Acquiring state lock. This may take a few moments...
+data.terraform_remote_state.foundation: Reading...
+random_string.suffix: Refreshing state... [id=s0mdnm]
+data.terraform_remote_state.foundation: Read complete after 0s
+data.azurerm_client_config.current: Reading...
+azurerm_service_plan.collectors: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Web/serverFarms/asp-grc-collectors-dev]
+data.azurerm_client_config.current: Read complete after 0s [id=Y2xpZW50Q29uZmlncy9jbGllbnRJZD0wNGIwNzc5NS04ZGRiLTQ2MWEtYmJlZS0wMmY5ZTFiZjdiNDY7b2JqZWN0SWQ9MDdiM2FmMGQtMjllZC00MmJmLWI2NDgtN2FjYWE1M2QxZGYzO3N1YnNjcmlwdGlvbklkPWI4MjA1NTgzLWUyMmYtNDJjZC05NTk3LThiMGVjNzMwNzM3Mjt0ZW5hbnRJZD0wZGZkNWQyMy1lZTc4LTQzYTYtYjUyNi0yNjFmMmVhMzc0Njk=]
+azurerm_cosmosdb_account.evidence: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm]
+azurerm_storage_account.func_internal: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcfuncs0mdnm]
+azurerm_storage_account.evidence: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm]
+azurerm_cosmosdb_sql_role_assignment.deployer_cosmos_write: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlRoleAssignments/cba65c6e-19af-4399-3ab3-e3cbb0f67bee]
+azurerm_cosmosdb_sql_database.grc: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlDatabases/grc]
+azurerm_cosmosdb_sql_container.frameworks: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlDatabases/grc/containers/frameworks]
+azurerm_cosmosdb_sql_container.assessments: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlDatabases/grc/containers/assessments]
+azurerm_cosmosdb_sql_container.keyvaults: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlDatabases/grc/containers/keyvaults]
+azurerm_cosmosdb_sql_container.mappings: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlDatabases/grc/containers/mappings]
+azurerm_role_assignment.deployer_blob_data: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm/providers/Microsoft.Authorization/roleAssignments/874d6cdf-b64e-353d-b7f9-083133aa8649]
+azurerm_storage_container.reports: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm/blobServices/default/containers/reports]
+azurerm_storage_container_immutability_policy.reports_worm: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Storage/storageAccounts/stgrcevids0mdnm/blobServices/default/containers/reports/immutabilityPolicies/default]
+azurerm_linux_function_app.collectors: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.Web/sites/func-grc-collectors-s0mdnm]
+azurerm_role_assignment.collector_keyvault_reader: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Authorization/roleAssignments/ffd319b1-7c9d-6be3-886b-9a4e9b60fcbb]
+azurerm_role_assignment.collector_security_reader: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/providers/Microsoft.Authorization/roleAssignments/8721435e-4702-ba03-1160-729e4a7ca1e1]
+azurerm_cosmosdb_sql_role_assignment.collector_cosmos_write: Refreshing state... [id=/subscriptions/b8205583-e22f-42cd-9597-8b0ec7307372/resourceGroups/rg-grc-evidence-dev/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-grc-evidence-s0mdnm/sqlRoleAssignments/eb4402b6-4e0e-a85e-61a7-dc7a1806dc2c]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

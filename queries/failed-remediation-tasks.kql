@@ -1,0 +1,13 @@
+// Failed Azure Policy remediation tasks, grouped by policy assignment (FAFO).
+// Detector for the enforcement loop: automation tried, the platform refused.
+AzureActivity
+| where OperationNameValue has "Microsoft.PolicyInsights/remediations"
+    or OperationNameValue has "Microsoft.PolicyInsights/remediationTasks"
+| where ActivityStatusValue in ("Failed", "Failure", "Failed ")
+| extend policy = tostring(parse_json(Properties).policyAssignmentId)
+| summarize
+    failures = count(),
+    lastFailure = max(TimeGenerated),
+    callers = make_set(Caller)
+  by policy, ResourceGroup, ActivityStatusValue
+| order by lastFailure desc

@@ -34,3 +34,33 @@ variable "public_blob_policy_effect" {
     error_message = "public_blob_policy_effect must be Audit, Deny, or Disabled."
   }
 }
+
+variable "kv_purge_policy_effect" {
+  description = "Effect for Key Vault purge protection. Audit until every vault is recoverable."
+  type        = string
+  default     = "Audit"
+  validation {
+    condition     = contains(["Audit", "Deny", "Disabled"], var.kv_purge_policy_effect)
+    error_message = "kv_purge_policy_effect must be Audit, Deny, or Disabled."
+  }
+}
+
+variable "app_tls_policy_effect" {
+  description = "Effect for App Service minimum TLS 1.2. Audit while legacy apps are inventoried."
+  type        = string
+  default     = "Audit"
+  validation {
+    condition     = contains(["Audit", "Deny", "Disabled"], var.app_tls_policy_effect)
+    error_message = "app_tls_policy_effect must be Audit, Deny, or Disabled."
+  }
+}
+
+variable "nsg_mgmt_policy_effect" {
+  description = "Effect for NSG rules that open SSH/RDP to the internet. Audit first; Deny after owners close the holes."
+  type        = string
+  default     = "Audit"
+  validation {
+    condition     = contains(["Audit", "Deny", "Disabled"], var.nsg_mgmt_policy_effect)
+    error_message = "nsg_mgmt_policy_effect must be Audit, Deny, or Disabled."
+  }
+}
