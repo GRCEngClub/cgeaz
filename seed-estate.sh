@@ -217,7 +217,7 @@ az identity create --name "$UAMI" --resource-group "$RG_PROD" --location "$LOCAT
 PID="$(az identity show --name "$UAMI" --resource-group "$RG_PROD" --query principalId -o tsv)"
 RG_PROD_ID="$(az group show --name "$RG_PROD" --query id -o tsv)"
 # MISCONFIG: Contributor on the whole resource group for a batch job that needs one
-# container. Your own gate rule (policy/broad_roles.rego) refuses this in Terraform;
+# container. Your own gate rule (policy/main/broad_roles.rego) refuses this in Terraform;
 # here it was done in the portal, as these things are. New identities can take a
 # minute to be assignable, hence the retry.
 if az role assignment list --assignee "$PID" --scope "$RG_PROD_ID" --role Contributor \

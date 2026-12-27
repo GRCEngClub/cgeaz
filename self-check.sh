@@ -55,7 +55,7 @@ grep -rq "identity {" stages/01-foundation/policies.tf stages/06-enforcement/*.t
 echo "== Operations =="
 [ -f .github/workflows/gate.yml ] && ok "CI gate workflow present" || bad "gate workflow missing"
 [ -f .github/workflows/drift.yml ] && ok "drift workflow present" || bad "drift workflow missing"
-ls policy/*.rego >/dev/null 2>&1 && ok "OPA gate rules present" || bad "no policy/*.rego rules"
+ls policy/main/*.rego >/dev/null 2>&1 && ok "OPA gate rules present" || bad "no policy/main/*.rego rules"
 if command -v conftest >/dev/null 2>&1; then
   echo "  (tip: prove the gate blocks — plan a public storage account and conftest it)"
 else
